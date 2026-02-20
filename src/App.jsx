@@ -245,7 +245,7 @@ function LoginScreen({ onLogin }) {
             <Icon name="shield" size={26} color="white"/>
           </div>
           <div style={{fontFamily:"'Fraunces',serif",fontSize:22,color:B.white,fontWeight:400,fontStyle:"italic"}}>Garima Agarwal</div>
-          <div style={{fontSize:12,color:"#64748B",marginTop:4}}>CA · CFA · IBBI Registered Valuer</div>
+          <div style={{fontSize:12,color:"#64748B",marginTop:4}}>CA · IBBI Registered Valuer</div>
         </div>
 
         {/* Card */}
