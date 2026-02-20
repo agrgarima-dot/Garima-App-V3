@@ -984,7 +984,7 @@ function Profile() {
           <div style={{width:52,height:52,borderRadius:"50%",background:grad,display:"flex",alignItems:"center",justifyContent:"center",fontSize:16,fontWeight:700,color:B.white,flexShrink:0}}>GA</div>
           <div style={{flex:1}}>
             <div style={{fontSize:14,fontWeight:700,color:B.dark}}>Garima Agarwal</div>
-            <div style={{fontSize:12,color:B.grey,marginTop:1}}>CA · CFA · IBBI Registered Valuer · IBBI/RV/14/2022/15038</div>
+            <div style={{fontSize:12,color:B.grey,marginTop:1}}>CA  · IBBI Registered Valuer · IBBI/RV/14/2022/15038</div>
           </div>
           <a href="https://wa.me/966503510581" target="_blank" rel="noopener"
             style={{display:"flex",alignItems:"center",gap:6,padding:"8px 14px",borderRadius:9,background:"#22C55E",color:B.white,fontWeight:700,fontSize:12,textDecoration:"none"}}>
